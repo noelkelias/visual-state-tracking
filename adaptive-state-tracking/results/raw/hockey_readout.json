@@ -1,0 +1,2803 @@
+[
+  {
+    "video": "0001_pt1.mp4",
+    "answer": "D",
+    "choices": [
+      "Game 3",
+      "Game 1",
+      "Game 2",
+      "Game 4"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "B",
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 18,
+          "per_object": {
+            "0": 9,
+            "1": 8,
+            "2": 1
+          },
+          "word": "18"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 1,
+          "col": 1,
+          "word": "Row 1, Column 1"
+        }
+      },
+      "order_by_duration": {
+        "pred": "B",
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0002_pt1.mp4",
+    "answer": "C",
+    "choices": [
+      "Game 3",
+      "Game 2",
+      "Game 1",
+      "Game 4"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "A",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 12,
+          "per_object": {
+            "0": 3,
+            "1": 1,
+            "2": 8
+          },
+          "word": "12"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 1,
+          "col": 1,
+          "word": "Row 1, Column 1"
+        }
+      },
+      "order_by_duration": {
+        "pred": "A",
+        "ok": false,
+        "raw": {
+          "obj": 2,
+          "word": "3",
+          "index_1based": 3
+        }
+      }
+    }
+  },
+  {
+    "video": "0003_pt1.mp4",
+    "answer": "A",
+    "choices": [
+      "Game 4",
+      "Game 3",
+      "Game 2",
+      "Game 1"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "D",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 21,
+          "per_object": {
+            "0": 7,
+            "1": 8,
+            "2": 6
+          },
+          "word": "21"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 2,
+          "word": "Right"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 1,
+          "col": 3,
+          "word": "Row 1, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "D",
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0004_pt1.mp4",
+    "answer": "B",
+    "choices": [
+      "Game 2",
+      "Game 1",
+      "Game 4",
+      "Game 3"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "A",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 12,
+          "per_object": {
+            "0": 9,
+            "1": 2,
+            "2": 1
+          },
+          "word": "12"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 2,
+          "word": "Right"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 3,
+          "word": "Row 3, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "A",
+        "ok": false,
+        "raw": {
+          "obj": 1,
+          "word": "2",
+          "index_1based": 2
+        }
+      }
+    }
+  },
+  {
+    "video": "0005_pt1.mp4",
+    "answer": "B",
+    "choices": [
+      "Game 2",
+      "Game 4",
+      "Game 3",
+      "Game 1"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "D",
+    "ok": false,
+    "n_frames": 87,
+    "n_tracks": 2,
+    "per_operator": {
+      "count_transitions": {
+        "pred": "A",
+        "ok": false,
+        "raw": {
+          "total": 2,
+          "per_object": {
+            "0": 1,
+            "1": 1
+          },
+          "word": "2"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 1,
+          "word": "Row 2, Column 1"
+        }
+      },
+      "order_by_duration": {
+        "pred": "D",
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0006_pt1.mp4",
+    "answer": "A",
+    "choices": [
+      "Game 4",
+      "Game 1",
+      "Game 2",
+      "Game 3"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "B",
+    "ok": false,
+    "n_frames": 133,
+    "n_tracks": 2,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 5,
+          "per_object": {
+            "0": 5,
+            "1": 0
+          },
+          "word": "5"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 1,
+          "word": "Center"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 3,
+          "word": "Row 3, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "B",
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0007_pt1.mp4",
+    "answer": "D",
+    "choices": [
+      "Game 1",
+      "Game 4",
+      "Game 3",
+      "Game 2"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "A",
+    "ok": false,
+    "n_frames": 171,
+    "n_tracks": 2,
+    "per_operator": {
+      "count_transitions": {
+        "pred": "D",
+        "ok": true,
+        "raw": {
+          "total": 2,
+          "per_object": {
+            "0": 1,
+            "1": 1
+          },
+          "word": "2"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 1,
+          "word": "Center"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 3,
+          "word": "Row 3, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "A",
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0008_pt1.mp4",
+    "answer": "D",
+    "choices": [
+      "Game 1",
+      "Game 2",
+      "Game 3",
+      "Game 4"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "C",
+    "ok": false,
+    "n_frames": 153,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 8,
+          "per_object": {
+            "0": 4,
+            "1": 2,
+            "2": 2
+          },
+          "word": "8"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 2,
+          "word": "Right"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 3,
+          "word": "Row 2, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "C",
+        "ok": false,
+        "raw": {
+          "obj": 2,
+          "word": "3",
+          "index_1based": 3
+        }
+      }
+    }
+  },
+  {
+    "video": "0009_pt1.mp4",
+    "answer": "D",
+    "choices": [
+      "Game 3",
+      "Game 4",
+      "Game 1",
+      "Game 2"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "D",
+    "ok": true,
+    "n_frames": 157,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 8,
+          "per_object": {
+            "0": 2,
+            "1": 2,
+            "2": 4
+          },
+          "word": "8"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 1,
+          "word": "Row 2, Column 1"
+        }
+      },
+      "order_by_duration": {
+        "pred": "D",
+        "ok": true,
+        "raw": {
+          "obj": 1,
+          "word": "2",
+          "index_1based": 2
+        }
+      }
+    }
+  },
+  {
+    "video": "0010_pt1.mp4",
+    "answer": "A",
+    "choices": [
+      "Game 2",
+      "Game 1",
+      "Game 3",
+      "Game 4"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "A",
+    "ok": true,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 12,
+          "per_object": {
+            "0": 5,
+            "1": 3,
+            "2": 4
+          },
+          "word": "12"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 2,
+          "word": "Right"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 3,
+          "word": "Row 3, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "A",
+        "ok": true,
+        "raw": {
+          "obj": 1,
+          "word": "2",
+          "index_1based": 2
+        }
+      }
+    }
+  },
+  {
+    "video": "0011_pt1.mp4",
+    "answer": "D",
+    "choices": [
+      "Game 4",
+      "Game 1",
+      "Game 2",
+      "Game 3"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "D",
+    "ok": true,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 12,
+          "per_object": {
+            "0": 5,
+            "1": 2,
+            "2": 5
+          },
+          "word": "12"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 1,
+          "word": "Row 3, Column 1"
+        }
+      },
+      "order_by_duration": {
+        "pred": "D",
+        "ok": true,
+        "raw": {
+          "obj": 2,
+          "word": "3",
+          "index_1based": 3
+        }
+      }
+    }
+  },
+  {
+    "video": "0012_pt1.mp4",
+    "answer": "A",
+    "choices": [
+      "Game 4",
+      "Game 1",
+      "Game 3",
+      "Game 2"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "D",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 8,
+          "per_object": {
+            "0": 4,
+            "1": 3,
+            "2": 1
+          },
+          "word": "8"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 2,
+          "word": "Right"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 3,
+          "word": "Row 2, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "D",
+        "ok": false,
+        "raw": {
+          "obj": 1,
+          "word": "2",
+          "index_1based": 2
+        }
+      }
+    }
+  },
+  {
+    "video": "0013_pt1.mp4",
+    "answer": "A",
+    "choices": [
+      "Game 3",
+      "Game 2",
+      "Game 1",
+      "Game 4"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "C",
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 20,
+          "per_object": {
+            "0": 15,
+            "1": 5,
+            "2": 0
+          },
+          "word": "20"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 1,
+          "col": 1,
+          "word": "Row 1, Column 1"
+        }
+      },
+      "order_by_duration": {
+        "pred": "C",
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0014_pt1.mp4",
+    "answer": "D",
+    "choices": [
+      "Game 1",
+      "Game 2",
+      "Game 4",
+      "Game 3"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "B",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 12,
+          "per_object": {
+            "0": 7,
+            "1": 4,
+            "2": 1
+          },
+          "word": "12"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 2,
+          "word": "Right"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 3,
+          "word": "Row 3, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "B",
+        "ok": false,
+        "raw": {
+          "obj": 1,
+          "word": "2",
+          "index_1based": 2
+        }
+      }
+    }
+  },
+  {
+    "video": "0015_pt1.mp4",
+    "answer": "B",
+    "choices": [
+      "Game 2",
+      "Game 1",
+      "Game 4",
+      "Game 3"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "B",
+    "ok": true,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 15,
+          "per_object": {
+            "0": 5,
+            "1": 6,
+            "2": 4
+          },
+          "word": "15"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 1,
+          "word": "Center"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 3,
+          "word": "Row 3, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "B",
+        "ok": true,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0016_pt1.mp4",
+    "answer": "A",
+    "choices": [
+      "Game 1",
+      "Game 4",
+      "Game 2",
+      "Game 3"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "A",
+    "ok": true,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 18,
+          "per_object": {
+            "0": 10,
+            "1": 2,
+            "2": 6
+          },
+          "word": "18"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 1,
+          "col": 1,
+          "word": "Row 1, Column 1"
+        }
+      },
+      "order_by_duration": {
+        "pred": "A",
+        "ok": true,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0017_pt1.mp4",
+    "answer": "D",
+    "choices": [
+      "Game 1",
+      "Game 2",
+      "Game 4",
+      "Game 3"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "B",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 16,
+          "per_object": {
+            "0": 8,
+            "1": 2,
+            "2": 6
+          },
+          "word": "16"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 2,
+          "word": "Right"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 3,
+          "word": "Row 3, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "B",
+        "ok": false,
+        "raw": {
+          "obj": 1,
+          "word": "2",
+          "index_1based": 2
+        }
+      }
+    }
+  },
+  {
+    "video": "0018_pt1.mp4",
+    "answer": "C",
+    "choices": [
+      "Game 3",
+      "Game 1",
+      "Game 4",
+      "Game 2"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "A",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 21,
+          "per_object": {
+            "0": 1,
+            "1": 10,
+            "2": 10
+          },
+          "word": "21"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 2,
+          "word": "Right"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 1,
+          "col": 3,
+          "word": "Row 1, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "A",
+        "ok": false,
+        "raw": {
+          "obj": 2,
+          "word": "3",
+          "index_1based": 3
+        }
+      }
+    }
+  },
+  {
+    "video": "0019_pt1.mp4",
+    "answer": "A",
+    "choices": [
+      "Game 1",
+      "Game 4",
+      "Game 2",
+      "Game 3"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "A",
+    "ok": true,
+    "n_frames": 132,
+    "n_tracks": 2,
+    "per_operator": {
+      "count_transitions": {
+        "pred": "B",
+        "ok": false,
+        "raw": {
+          "total": 4,
+          "per_object": {
+            "0": 0,
+            "1": 4
+          },
+          "word": "4"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 1,
+          "word": "Center"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 3,
+          "word": "Row 3, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "A",
+        "ok": true,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0020_pt1.mp4",
+    "answer": "A",
+    "choices": [
+      "Game 4",
+      "Game 3",
+      "Game 1",
+      "Game 2"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "C",
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 9,
+          "per_object": {
+            "0": 3,
+            "1": 1,
+            "2": 5
+          },
+          "word": "9"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 2,
+          "word": "Right"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 3,
+          "word": "Row 3, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "C",
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0021_pt1.mp4",
+    "answer": "C",
+    "choices": [
+      "Game 2",
+      "Game 4",
+      "Game 1",
+      "Game 3"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "D",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 14,
+          "per_object": {
+            "0": 1,
+            "1": 4,
+            "2": 9
+          },
+          "word": "14"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 1,
+          "word": "Center"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 2,
+          "word": "Row 3, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": "D",
+        "ok": false,
+        "raw": {
+          "obj": 2,
+          "word": "3",
+          "index_1based": 3
+        }
+      }
+    }
+  },
+  {
+    "video": "0022_pt1.mp4",
+    "answer": "D",
+    "choices": [
+      "Game 1",
+      "Game 2",
+      "Game 3",
+      "Game 4"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "C",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 21,
+          "per_object": {
+            "0": 9,
+            "1": 1,
+            "2": 11
+          },
+          "word": "21"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 2,
+          "word": "Right"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 3,
+          "word": "Row 3, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "C",
+        "ok": false,
+        "raw": {
+          "obj": 2,
+          "word": "3",
+          "index_1based": 3
+        }
+      }
+    }
+  },
+  {
+    "video": "0023_pt1.mp4",
+    "answer": "D",
+    "choices": [
+      "Game 2",
+      "Game 3",
+      "Game 1",
+      "Game 4"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "C",
+    "ok": false,
+    "n_frames": 151,
+    "n_tracks": 2,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 14,
+          "per_object": {
+            "0": 10,
+            "1": 4
+          },
+          "word": "14"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 1,
+          "word": "Center"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 3,
+          "word": "Row 3, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "C",
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0024_pt1.mp4",
+    "answer": "D",
+    "choices": [
+      "Game 3",
+      "Game 2",
+      "Game 4",
+      "Game 1"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "B",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 13,
+          "per_object": {
+            "0": 3,
+            "1": 7,
+            "2": 3
+          },
+          "word": "13"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 1,
+          "word": "Center"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 1,
+          "col": 2,
+          "word": "Row 1, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": "B",
+        "ok": false,
+        "raw": {
+          "obj": 1,
+          "word": "2",
+          "index_1based": 2
+        }
+      }
+    }
+  },
+  {
+    "video": "0025_pt1.mp4",
+    "answer": "D",
+    "choices": [
+      "Game 4",
+      "Game 3",
+      "Game 2",
+      "Game 1"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "B",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 14,
+          "per_object": {
+            "0": 6,
+            "1": 6,
+            "2": 2
+          },
+          "word": "14"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 2,
+          "word": "Right"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 1,
+          "col": 3,
+          "word": "Row 1, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "B",
+        "ok": false,
+        "raw": {
+          "obj": 2,
+          "word": "3",
+          "index_1based": 3
+        }
+      }
+    }
+  },
+  {
+    "video": "0026_pt1.mp4",
+    "answer": "B",
+    "choices": [
+      "Game 1",
+      "Game 2",
+      "Game 4",
+      "Game 3"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "D",
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 16,
+          "per_object": {
+            "0": 8,
+            "1": 5,
+            "2": 3
+          },
+          "word": "16"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 1,
+          "col": 1,
+          "word": "Row 1, Column 1"
+        }
+      },
+      "order_by_duration": {
+        "pred": "D",
+        "ok": false,
+        "raw": {
+          "obj": 2,
+          "word": "3",
+          "index_1based": 3
+        }
+      }
+    }
+  },
+  {
+    "video": "0027_pt1.mp4",
+    "answer": "C",
+    "choices": [
+      "Game 3",
+      "Game 4",
+      "Game 1",
+      "Game 2"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "D",
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 16,
+          "per_object": {
+            "0": 3,
+            "1": 6,
+            "2": 7
+          },
+          "word": "16"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 1,
+          "word": "Center"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 3,
+          "word": "Row 3, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "D",
+        "ok": false,
+        "raw": {
+          "obj": 1,
+          "word": "2",
+          "index_1based": 2
+        }
+      }
+    }
+  },
+  {
+    "video": "0028_pt1.mp4",
+    "answer": "A",
+    "choices": [
+      "Game 2",
+      "Game 1",
+      "Game 3",
+      "Game 4"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "B",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 20,
+          "per_object": {
+            "0": 12,
+            "1": 2,
+            "2": 6
+          },
+          "word": "20"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 1,
+          "col": 1,
+          "word": "Row 1, Column 1"
+        }
+      },
+      "order_by_duration": {
+        "pred": "B",
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0029_pt1.mp4",
+    "answer": "C",
+    "choices": [
+      "Game 1",
+      "Game 2",
+      "Game 3",
+      "Game 4"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "C",
+    "ok": true,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 20,
+          "per_object": {
+            "0": 13,
+            "1": 5,
+            "2": 2
+          },
+          "word": "20"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 1,
+          "word": "Center"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 1,
+          "col": 3,
+          "word": "Row 1, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "C",
+        "ok": true,
+        "raw": {
+          "obj": 2,
+          "word": "3",
+          "index_1based": 3
+        }
+      }
+    }
+  },
+  {
+    "video": "0030_pt1.mp4",
+    "answer": "A",
+    "choices": [
+      "Game 2",
+      "Game 3",
+      "Game 4",
+      "Game 1"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": null,
+    "ok": false,
+    "n_frames": 1,
+    "n_tracks": 2,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 0,
+          "per_object": {
+            "0": 0,
+            "1": 0
+          },
+          "word": "0"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 1,
+          "word": "Center"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 3,
+          "word": "Row 3, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {}
+      }
+    }
+  },
+  {
+    "video": "0031_pt1.mp4",
+    "answer": "D",
+    "choices": [
+      "Game 3",
+      "Game 1",
+      "Game 2",
+      "Game 4"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": null,
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 9,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 36,
+          "per_object": {
+            "0": 2,
+            "1": 6,
+            "2": 3,
+            "3": 5,
+            "4": 1,
+            "5": 9,
+            "6": 3,
+            "7": 5,
+            "8": 2
+          },
+          "word": "36"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 3,
+          "word": null
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 3,
+          "word": "Row 2, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 5,
+          "word": "6",
+          "index_1based": 6
+        }
+      }
+    }
+  },
+  {
+    "video": "0032_pt1.mp4",
+    "answer": "C",
+    "choices": [
+      "Game 1",
+      "Game 3",
+      "Game 2",
+      "Game 4"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "B",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 23,
+          "per_object": {
+            "0": 7,
+            "1": 12,
+            "2": 4
+          },
+          "word": "23"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 2,
+          "word": "Right"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 1,
+          "col": 3,
+          "word": "Row 1, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "B",
+        "ok": false,
+        "raw": {
+          "obj": 2,
+          "word": "3",
+          "index_1based": 3
+        }
+      }
+    }
+  },
+  {
+    "video": "0033_pt1.mp4",
+    "answer": "D",
+    "choices": [
+      "Game 3",
+      "Game 4",
+      "Game 2",
+      "Game 1"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "C",
+    "ok": false,
+    "n_frames": 120,
+    "n_tracks": 2,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 6,
+          "per_object": {
+            "0": 4,
+            "1": 2
+          },
+          "word": "6"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 1,
+          "word": "Center"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 3,
+          "word": "Row 3, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "C",
+        "ok": false,
+        "raw": {
+          "obj": 1,
+          "word": "2",
+          "index_1based": 2
+        }
+      }
+    }
+  },
+  {
+    "video": "0034_pt1.mp4",
+    "answer": "D",
+    "choices": [
+      "Game 3",
+      "Game 1",
+      "Game 4",
+      "Game 2"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "A",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 10,
+          "per_object": {
+            "0": 5,
+            "1": 4,
+            "2": 1
+          },
+          "word": "10"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 1,
+          "word": "Row 2, Column 1"
+        }
+      },
+      "order_by_duration": {
+        "pred": "A",
+        "ok": false,
+        "raw": {
+          "obj": 2,
+          "word": "3",
+          "index_1based": 3
+        }
+      }
+    }
+  },
+  {
+    "video": "0035_pt1.mp4",
+    "answer": "B",
+    "choices": [
+      "Game 1",
+      "Game 4",
+      "Game 2",
+      "Game 3"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "A",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 13,
+          "per_object": {
+            "0": 3,
+            "1": 7,
+            "2": 3
+          },
+          "word": "13"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 2,
+          "word": "Right"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 3,
+          "word": "Row 3, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "A",
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0036_pt1.mp4",
+    "answer": "C",
+    "choices": [
+      "Game 1",
+      "Game 2",
+      "Game 3",
+      "Game 4"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "C",
+    "ok": true,
+    "n_frames": 130,
+    "n_tracks": 9,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 45,
+          "per_object": {
+            "0": 8,
+            "1": 2,
+            "2": 5,
+            "3": 8,
+            "4": 2,
+            "5": 5,
+            "6": 8,
+            "7": 2,
+            "8": 5
+          },
+          "word": "45"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 1,
+          "word": "Row 3, Column 1"
+        }
+      },
+      "order_by_duration": {
+        "pred": "C",
+        "ok": true,
+        "raw": {
+          "obj": 2,
+          "word": "3",
+          "index_1based": 3
+        }
+      }
+    }
+  },
+  {
+    "video": "0037_pt1.mp4",
+    "answer": "A",
+    "choices": [
+      "Game 4",
+      "Game 2",
+      "Game 1",
+      "Game 3"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "B",
+    "ok": false,
+    "n_frames": 61,
+    "n_tracks": 2,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 8,
+          "per_object": {
+            "0": 4,
+            "1": 4
+          },
+          "word": "8"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 1,
+          "word": "Center"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 1,
+          "col": 3,
+          "word": "Row 1, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "B",
+        "ok": false,
+        "raw": {
+          "obj": 1,
+          "word": "2",
+          "index_1based": 2
+        }
+      }
+    }
+  },
+  {
+    "video": "0038_pt1.mp4",
+    "answer": "D",
+    "choices": [
+      "Game 4",
+      "Game 1",
+      "Game 2",
+      "Game 3"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "C",
+    "ok": false,
+    "n_frames": 172,
+    "n_tracks": 2,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 6,
+          "per_object": {
+            "0": 3,
+            "1": 3
+          },
+          "word": "6"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 1,
+          "word": "Row 3, Column 1"
+        }
+      },
+      "order_by_duration": {
+        "pred": "C",
+        "ok": false,
+        "raw": {
+          "obj": 1,
+          "word": "2",
+          "index_1based": 2
+        }
+      }
+    }
+  },
+  {
+    "video": "0039_pt1.mp4",
+    "answer": "C",
+    "choices": [
+      "Game 4",
+      "Game 1",
+      "Game 2",
+      "Game 3"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": null,
+    "ok": false,
+    "n_frames": 1,
+    "n_tracks": 9,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 0,
+          "per_object": {
+            "0": 0,
+            "1": 0,
+            "2": 0,
+            "3": 0,
+            "4": 0,
+            "5": 0,
+            "6": 0,
+            "7": 0,
+            "8": 0
+          },
+          "word": "0"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 5,
+          "word": null
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 3,
+          "word": "Row 3, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {}
+      }
+    }
+  },
+  {
+    "video": "0040_pt1.mp4",
+    "answer": "D",
+    "choices": [
+      "Game 2",
+      "Game 1",
+      "Game 3",
+      "Game 4"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "C",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 13,
+          "per_object": {
+            "0": 5,
+            "1": 5,
+            "2": 3
+          },
+          "word": "13"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 1,
+          "word": "Center"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 1,
+          "col": 1,
+          "word": "Row 1, Column 1"
+        }
+      },
+      "order_by_duration": {
+        "pred": "C",
+        "ok": false,
+        "raw": {
+          "obj": 2,
+          "word": "3",
+          "index_1based": 3
+        }
+      }
+    }
+  },
+  {
+    "video": "0041_pt1.mp4",
+    "answer": "A",
+    "choices": [
+      "Game 1",
+      "Game 2",
+      "Game 3",
+      "Game 4"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "C",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 21,
+          "per_object": {
+            "0": 5,
+            "1": 1,
+            "2": 15
+          },
+          "word": "21"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 1,
+          "col": 1,
+          "word": "Row 1, Column 1"
+        }
+      },
+      "order_by_duration": {
+        "pred": "C",
+        "ok": false,
+        "raw": {
+          "obj": 2,
+          "word": "3",
+          "index_1based": 3
+        }
+      }
+    }
+  },
+  {
+    "video": "0042_pt1.mp4",
+    "answer": "B",
+    "choices": [
+      "Game 4",
+      "Game 3",
+      "Game 2",
+      "Game 1"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "C",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": "A",
+        "ok": false,
+        "raw": {
+          "total": 4,
+          "per_object": {
+            "0": 2,
+            "1": 2,
+            "2": 0
+          },
+          "word": "4"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 1,
+          "word": "Center"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": "C",
+        "ok": false,
+        "raw": {
+          "obj": 1,
+          "word": "2",
+          "index_1based": 2
+        }
+      }
+    }
+  },
+  {
+    "video": "0043_pt1.mp4",
+    "answer": "D",
+    "choices": [
+      "Game 2",
+      "Game 4",
+      "Game 1",
+      "Game 3"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "C",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 15,
+          "per_object": {
+            "0": 5,
+            "1": 7,
+            "2": 3
+          },
+          "word": "15"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 1,
+          "word": "Center"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 3,
+          "word": "Row 3, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "C",
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0044_pt1.mp4",
+    "answer": "C",
+    "choices": [
+      "Game 1",
+      "Game 3",
+      "Game 2",
+      "Game 4"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "B",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 12,
+          "per_object": {
+            "0": 6,
+            "1": 5,
+            "2": 1
+          },
+          "word": "12"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 1,
+          "word": "Center"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": "B",
+        "ok": false,
+        "raw": {
+          "obj": 2,
+          "word": "3",
+          "index_1based": 3
+        }
+      }
+    }
+  },
+  {
+    "video": "0045_pt1.mp4",
+    "answer": "D",
+    "choices": [
+      "Game 1",
+      "Game 4",
+      "Game 2",
+      "Game 3"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "C",
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 15,
+          "per_object": {
+            "0": 9,
+            "1": 2,
+            "2": 4
+          },
+          "word": "15"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 2,
+          "word": "Right"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 3,
+          "word": "Row 2, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "C",
+        "ok": false,
+        "raw": {
+          "obj": 1,
+          "word": "2",
+          "index_1based": 2
+        }
+      }
+    }
+  },
+  {
+    "video": "0046_pt1.mp4",
+    "answer": "C",
+    "choices": [
+      "Game 3",
+      "Game 1",
+      "Game 2",
+      "Game 4"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "B",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 17,
+          "per_object": {
+            "0": 2,
+            "1": 7,
+            "2": 8
+          },
+          "word": "17"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 1,
+          "col": 1,
+          "word": "Row 1, Column 1"
+        }
+      },
+      "order_by_duration": {
+        "pred": "B",
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0047_pt1.mp4",
+    "answer": "C",
+    "choices": [
+      "Game 2",
+      "Game 1",
+      "Game 3",
+      "Game 4"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "A",
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 8,
+          "per_object": {
+            "0": 3,
+            "1": 4,
+            "2": 1
+          },
+          "word": "8"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 1,
+          "word": "Center"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 1,
+          "col": 1,
+          "word": "Row 1, Column 1"
+        }
+      },
+      "order_by_duration": {
+        "pred": "A",
+        "ok": false,
+        "raw": {
+          "obj": 1,
+          "word": "2",
+          "index_1based": 2
+        }
+      }
+    }
+  },
+  {
+    "video": "0048_pt1.mp4",
+    "answer": "D",
+    "choices": [
+      "Game 2",
+      "Game 1",
+      "Game 3",
+      "Game 4"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "B",
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 39,
+          "per_object": {
+            "0": 8,
+            "1": 19,
+            "2": 12
+          },
+          "word": "39"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 1,
+          "word": "Center"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 1,
+          "col": 3,
+          "word": "Row 1, Column 3"
+        }
+      },
+      "order_by_duration": {
+        "pred": "B",
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0049_pt1.mp4",
+    "answer": "D",
+    "choices": [
+      "Game 4",
+      "Game 1",
+      "Game 2",
+      "Game 3"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "D",
+    "ok": true,
+    "n_frames": 240,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 23,
+          "per_object": {
+            "0": 5,
+            "1": 11,
+            "2": 7
+          },
+          "word": "23"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 1,
+          "word": "Center"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 3,
+          "col": 2,
+          "word": "Row 3, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": "D",
+        "ok": true,
+        "raw": {
+          "obj": 2,
+          "word": "3",
+          "index_1based": 3
+        }
+      }
+    }
+  },
+  {
+    "video": "0050_pt1.mp4",
+    "answer": "C",
+    "choices": [
+      "Game 2",
+      "Game 1",
+      "Game 3",
+      "Game 4"
+    ],
+    "chosen_operator": "order_by_duration",
+    "pred": "C",
+    "ok": true,
+    "n_frames": 243,
+    "n_tracks": 3,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 16,
+          "per_object": {
+            "0": 6,
+            "1": 2,
+            "2": 8
+          },
+          "word": "16"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 1,
+          "word": "Center"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": "C",
+        "ok": true,
+        "raw": {
+          "obj": 2,
+          "word": "3",
+          "index_1based": 3
+        }
+      }
+    }
+  }
+]

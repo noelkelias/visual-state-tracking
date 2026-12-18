@@ -1,0 +1,804 @@
+{
+ "rows": [
+  {
+   "i": 0,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 0,
+   "vlm_last": 1
+  },
+  {
+   "i": 1,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 2,
+   "vlm_last": 1
+  },
+  {
+   "i": 2,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 0,
+   "vlm_last": 1
+  },
+  {
+   "i": 3,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 0,
+   "vlm_last": 1
+  },
+  {
+   "i": 4,
+   "truth": 1,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 1,
+   "vlm_last": 1
+  },
+  {
+   "i": 5,
+   "truth": 1,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 3,
+   "vlm_last": 1
+  },
+  {
+   "i": 6,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 3,
+   "vlm_last": null
+  },
+  {
+   "i": 7,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 2,
+   "vlm_last": 1
+  },
+  {
+   "i": 8,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 2,
+   "vlm_last": 1
+  },
+  {
+   "i": 9,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 2,
+   "vlm_last": null
+  },
+  {
+   "i": 10,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 2,
+   "vlm_last": 1
+  },
+  {
+   "i": 11,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 1,
+   "vlm_last": 1
+  },
+  {
+   "i": 12,
+   "truth": 1,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 1,
+   "vlm_last": null
+  },
+  {
+   "i": 13,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 0,
+   "vlm_last": 1
+  },
+  {
+   "i": 14,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 1,
+   "vlm_last": 1
+  },
+  {
+   "i": 15,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 0,
+   "vlm_last": null
+  },
+  {
+   "i": 16,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 3,
+   "vlm_last": 1
+  },
+  {
+   "i": 17,
+   "truth": 1,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 2,
+   "vlm_last": 1
+  },
+  {
+   "i": 18,
+   "truth": 1,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 1,
+   "vlm_last": 1
+  },
+  {
+   "i": 19,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 0,
+   "vlm_last": 1
+  },
+  {
+   "i": 20,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 0,
+   "vlm_last": 1
+  },
+  {
+   "i": 21,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 0,
+   "vlm_last": 0
+  },
+  {
+   "i": 22,
+   "truth": 1,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 3,
+   "vlm_last": 1
+  },
+  {
+   "i": 23,
+   "truth": 1,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 0,
+   "vlm_last": 1
+  },
+  {
+   "i": 24,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 1,
+   "vlm_last": 1
+  },
+  {
+   "i": 25,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 0,
+   "vlm_last": 1
+  },
+  {
+   "i": 26,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 3,
+   "vlm_last": null
+  },
+  {
+   "i": 27,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 3,
+   "vlm_last": 1
+  },
+  {
+   "i": 28,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 0,
+   "vlm_last": null
+  },
+  {
+   "i": 29,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 3,
+   "vlm_last": null
+  },
+  {
+   "i": 30,
+   "truth": 1,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 2,
+   "vlm_last": 1
+  },
+  {
+   "i": 31,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 1,
+   "vlm_last": null
+  },
+  {
+   "i": 32,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 1,
+   "vlm_last": 1
+  },
+  {
+   "i": 33,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 2,
+   "vlm_last": 1
+  },
+  {
+   "i": 34,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 3,
+   "vlm_last": 1
+  },
+  {
+   "i": 35,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 1,
+   "vlm_last": 1
+  },
+  {
+   "i": 36,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 2,
+   "vlm_last": null
+  },
+  {
+   "i": 37,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 2,
+   "vlm_last": 1
+  },
+  {
+   "i": 38,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 0,
+   "vlm_last": 1
+  },
+  {
+   "i": 39,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 0,
+   "vlm_last": null
+  },
+  {
+   "i": 40,
+   "truth": 1,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 0,
+   "vlm_last": 0
+  },
+  {
+   "i": 41,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 2,
+   "vlm_last": null
+  },
+  {
+   "i": 42,
+   "truth": 1,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 3,
+   "vlm_last": 1
+  },
+  {
+   "i": 43,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 3,
+   "vlm_last": 1
+  },
+  {
+   "i": 44,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 2,
+   "vlm_last": null
+  },
+  {
+   "i": 45,
+   "truth": 1,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 3,
+   "vlm_last": 1
+  },
+  {
+   "i": 46,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 2,
+   "vlm_last": null
+  },
+  {
+   "i": 47,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 1,
+   "vlm_last": 1
+  },
+  {
+   "i": 48,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 2,
+   "vlm_last": null
+  },
+  {
+   "i": 49,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 3,
+   "vlm_last": 1
+  },
+  {
+   "i": 50,
+   "truth": 1,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 2,
+   "vlm_last": null
+  },
+  {
+   "i": 51,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 0,
+   "vlm_last": 1
+  },
+  {
+   "i": 52,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 3,
+   "vlm_last": 1
+  },
+  {
+   "i": 53,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 1,
+   "vlm_last": 1
+  },
+  {
+   "i": 54,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 0,
+   "vlm_last": null
+  },
+  {
+   "i": 55,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 1,
+   "vlm_last": null
+  },
+  {
+   "i": 56,
+   "truth": 1,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 1,
+   "vlm_last": 1
+  },
+  {
+   "i": 57,
+   "truth": 1,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 0,
+   "vlm_last": 1
+  },
+  {
+   "i": 58,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 2,
+   "vlm_last": 1
+  },
+  {
+   "i": 59,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 2,
+   "vlm_last": 1
+  },
+  {
+   "i": 60,
+   "truth": 1,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 2,
+   "vlm_last": 1
+  },
+  {
+   "i": 61,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 2,
+   "vlm_last": null
+  },
+  {
+   "i": 62,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 3,
+   "vlm_last": 1
+  },
+  {
+   "i": 63,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 2,
+   "vlm_last": 1
+  },
+  {
+   "i": 64,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 1,
+   "vlm_last": 1
+  },
+  {
+   "i": 65,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 1,
+   "vlm_last": 1
+  },
+  {
+   "i": 66,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 2,
+   "vlm_last": null
+  },
+  {
+   "i": 67,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 1,
+   "vlm_last": null
+  },
+  {
+   "i": 68,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 0,
+   "vlm_last": null
+  },
+  {
+   "i": 69,
+   "truth": 1,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 2,
+   "vlm_last": 0
+  },
+  {
+   "i": 70,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 3,
+   "vlm_last": null
+  },
+  {
+   "i": 71,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 0,
+   "vlm_last": 1
+  },
+  {
+   "i": 72,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 2,
+   "vlm_last": 1
+  },
+  {
+   "i": 73,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 3,
+   "vlm_last": 1
+  },
+  {
+   "i": 74,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 1,
+   "vlm_last": 1
+  },
+  {
+   "i": 75,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 0,
+   "vlm_last": 1
+  },
+  {
+   "i": 76,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 0,
+   "vlm_last": 1
+  },
+  {
+   "i": 77,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 1,
+   "vlm_last": null
+  },
+  {
+   "i": 78,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 3,
+   "vlm_last": 1
+  },
+  {
+   "i": 79,
+   "truth": 1,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 2,
+   "vlm_last": null
+  },
+  {
+   "i": 80,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 2,
+   "vlm_last": 1
+  },
+  {
+   "i": 81,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 1,
+   "vlm_last": 1
+  },
+  {
+   "i": 82,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 0,
+   "vlm_last": 1
+  },
+  {
+   "i": 83,
+   "truth": 1,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 1,
+   "vlm_last": null
+  },
+  {
+   "i": 84,
+   "truth": 1,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 1,
+   "vlm_last": 1
+  },
+  {
+   "i": 85,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 3,
+   "vlm_last": 1
+  },
+  {
+   "i": 86,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 2,
+   "vlm_last": 1
+  },
+  {
+   "i": 87,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 3,
+   "vlm_last": null
+  },
+  {
+   "i": 88,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 1,
+   "vlm_last": 1
+  },
+  {
+   "i": 89,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 2,
+   "vlm_last": 1
+  },
+  {
+   "i": 90,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 2,
+   "vlm_last": null
+  },
+  {
+   "i": 91,
+   "truth": 0,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 0,
+   "vlm_last": null
+  },
+  {
+   "i": 92,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 1,
+   "vlm_last": 1
+  },
+  {
+   "i": 93,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 1,
+   "vlm_last": null
+  },
+  {
+   "i": 94,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 0,
+   "vlm": 1,
+   "vlm_last": 1
+  },
+  {
+   "i": 95,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 1,
+   "vlm_last": null
+  },
+  {
+   "i": 96,
+   "truth": 3,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 3,
+   "vlm_last": 1
+  },
+  {
+   "i": 97,
+   "truth": 1,
+   "n_swaps": 16,
+   "state": 1,
+   "vlm": 2,
+   "vlm_last": 1
+  },
+  {
+   "i": 98,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 3,
+   "vlm": 0,
+   "vlm_last": 1
+  },
+  {
+   "i": 99,
+   "truth": 2,
+   "n_swaps": 16,
+   "state": 2,
+   "vlm": 3,
+   "vlm_last": null
+  }
+ ]
+}

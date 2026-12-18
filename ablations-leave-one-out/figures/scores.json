@@ -1,0 +1,29 @@
+{
+  "n": 1462,
+  "arms": {
+    "full": {
+      "overall": 33.56,
+      "mcq": 33.27,
+      "numeric": 33.72,
+      "baseline_overall": 30.53
+    },
+    "no_frames": {
+      "overall": 31.36,
+      "mcq": 31.38,
+      "numeric": 31.35,
+      "baseline_overall": 30.55
+    },
+    "no_counting": {
+      "overall": 31.41,
+      "mcq": 31.95,
+      "numeric": 31.1,
+      "baseline_overall": 30.18
+    },
+    "no_tracking": {
+      "overall": 32.06,
+      "mcq": 31.38,
+      "numeric": 32.44,
+      "baseline_overall": 30.42
+    }
+  }
+}

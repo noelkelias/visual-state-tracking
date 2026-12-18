@@ -1,0 +1,604 @@
+{
+ "rows": [
+  {
+   "i": 0,
+   "result": "dropped",
+   "success": false,
+   "target": 1,
+   "land": null,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 1,
+   "result": "success",
+   "success": true,
+   "target": 0,
+   "land": 0,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 2,
+   "result": "success",
+   "success": true,
+   "target": 1,
+   "land": 1,
+   "state_pred": false,
+   "vlm_pred": true,
+   "vlm_last_pred": true
+  },
+  {
+   "i": 3,
+   "result": "dropped",
+   "success": false,
+   "target": 2,
+   "land": null,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 4,
+   "result": "success",
+   "success": true,
+   "target": 2,
+   "land": 2,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 5,
+   "result": "success",
+   "success": true,
+   "target": 0,
+   "land": 0,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 6,
+   "result": "wrong_bin",
+   "success": false,
+   "target": 2,
+   "land": 1,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 7,
+   "result": "dropped",
+   "success": false,
+   "target": 1,
+   "land": null,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": true
+  },
+  {
+   "i": 8,
+   "result": "dropped",
+   "success": false,
+   "target": 1,
+   "land": null,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 9,
+   "result": "wrong_bin",
+   "success": false,
+   "target": 1,
+   "land": 0,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 10,
+   "result": "wrong_bin",
+   "success": false,
+   "target": 2,
+   "land": 1,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 11,
+   "result": "wrong_bin",
+   "success": false,
+   "target": 0,
+   "land": 2,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 12,
+   "result": "dropped",
+   "success": false,
+   "target": 0,
+   "land": null,
+   "state_pred": false,
+   "vlm_pred": null,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 13,
+   "result": "success",
+   "success": true,
+   "target": 1,
+   "land": 1,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 14,
+   "result": "success",
+   "success": true,
+   "target": 2,
+   "land": 2,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 15,
+   "result": "wrong_bin",
+   "success": false,
+   "target": 2,
+   "land": 1,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 16,
+   "result": "wrong_bin",
+   "success": false,
+   "target": 2,
+   "land": 1,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 17,
+   "result": "dropped",
+   "success": false,
+   "target": 0,
+   "land": null,
+   "state_pred": false,
+   "vlm_pred": null,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 18,
+   "result": "wrong_bin",
+   "success": false,
+   "target": 2,
+   "land": 0,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 19,
+   "result": "wrong_bin",
+   "success": false,
+   "target": 2,
+   "land": 0,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 20,
+   "result": "success",
+   "success": true,
+   "target": 2,
+   "land": 2,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 21,
+   "result": "success",
+   "success": true,
+   "target": 0,
+   "land": 0,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 22,
+   "result": "success",
+   "success": true,
+   "target": 1,
+   "land": 1,
+   "state_pred": false,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 23,
+   "result": "wrong_bin",
+   "success": false,
+   "target": 1,
+   "land": 2,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": true
+  },
+  {
+   "i": 24,
+   "result": "success",
+   "success": true,
+   "target": 1,
+   "land": 1,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 25,
+   "result": "success",
+   "success": true,
+   "target": 2,
+   "land": 2,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 26,
+   "result": "success",
+   "success": true,
+   "target": 1,
+   "land": 1,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 27,
+   "result": "dropped",
+   "success": false,
+   "target": 0,
+   "land": null,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 28,
+   "result": "success",
+   "success": true,
+   "target": 2,
+   "land": 2,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 29,
+   "result": "dropped",
+   "success": false,
+   "target": 1,
+   "land": null,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": true
+  },
+  {
+   "i": 30,
+   "result": "success",
+   "success": true,
+   "target": 2,
+   "land": 2,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 31,
+   "result": "success",
+   "success": true,
+   "target": 0,
+   "land": 0,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 32,
+   "result": "dropped",
+   "success": false,
+   "target": 0,
+   "land": null,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 33,
+   "result": "dropped",
+   "success": false,
+   "target": 2,
+   "land": null,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 34,
+   "result": "success",
+   "success": true,
+   "target": 2,
+   "land": 2,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 35,
+   "result": "dropped",
+   "success": false,
+   "target": 0,
+   "land": null,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 36,
+   "result": "success",
+   "success": true,
+   "target": 0,
+   "land": 0,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 37,
+   "result": "dropped",
+   "success": false,
+   "target": 2,
+   "land": null,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 38,
+   "result": "success",
+   "success": true,
+   "target": 0,
+   "land": 0,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 39,
+   "result": "dropped",
+   "success": false,
+   "target": 0,
+   "land": null,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 40,
+   "result": "success",
+   "success": true,
+   "target": 1,
+   "land": 1,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 41,
+   "result": "dropped",
+   "success": false,
+   "target": 1,
+   "land": null,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 42,
+   "result": "success",
+   "success": true,
+   "target": 2,
+   "land": 2,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 43,
+   "result": "success",
+   "success": true,
+   "target": 1,
+   "land": 1,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 44,
+   "result": "success",
+   "success": true,
+   "target": 2,
+   "land": 2,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 45,
+   "result": "success",
+   "success": true,
+   "target": 0,
+   "land": 0,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 46,
+   "result": "wrong_bin",
+   "success": false,
+   "target": 2,
+   "land": 0,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 47,
+   "result": "success",
+   "success": true,
+   "target": 2,
+   "land": 2,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 48,
+   "result": "success",
+   "success": true,
+   "target": 2,
+   "land": 2,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 49,
+   "result": "dropped",
+   "success": false,
+   "target": 0,
+   "land": null,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 50,
+   "result": "wrong_bin",
+   "success": false,
+   "target": 0,
+   "land": 2,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 51,
+   "result": "success",
+   "success": true,
+   "target": 0,
+   "land": 0,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 52,
+   "result": "wrong_bin",
+   "success": false,
+   "target": 2,
+   "land": 1,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 53,
+   "result": "wrong_bin",
+   "success": false,
+   "target": 1,
+   "land": 0,
+   "state_pred": false,
+   "vlm_pred": false,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 54,
+   "result": "wrong_bin",
+   "success": false,
+   "target": 0,
+   "land": 2,
+   "state_pred": false,
+   "vlm_pred": null,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 55,
+   "result": "success",
+   "success": true,
+   "target": 1,
+   "land": 1,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 56,
+   "result": "success",
+   "success": true,
+   "target": 1,
+   "land": 1,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 57,
+   "result": "wrong_bin",
+   "success": false,
+   "target": 0,
+   "land": 2,
+   "state_pred": false,
+   "vlm_pred": null,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 58,
+   "result": "success",
+   "success": true,
+   "target": 2,
+   "land": 2,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  },
+  {
+   "i": 59,
+   "result": "success",
+   "success": true,
+   "target": 1,
+   "land": 1,
+   "state_pred": true,
+   "vlm_pred": true,
+   "vlm_last_pred": false
+  }
+ ]
+}

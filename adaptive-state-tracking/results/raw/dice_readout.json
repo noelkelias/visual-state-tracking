@@ -1,0 +1,2440 @@
+[
+  {
+    "video": "0001_pt1.mp4",
+    "answer": 4,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 8,
+          "per_object": {
+            "0": 8
+          },
+          "word": "8"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0002_pt1.mp4",
+    "answer": 3,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 11,
+          "per_object": {
+            "0": 11
+          },
+          "word": "11"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0003_pt1.mp4",
+    "answer": 5,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 0,
+          "per_object": {
+            "0": 0
+          },
+          "word": "0"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {}
+      }
+    }
+  },
+  {
+    "video": "0004_pt1.mp4",
+    "answer": 1,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 0,
+          "per_object": {
+            "0": 0
+          },
+          "word": "0"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0005_pt1.mp4",
+    "answer": 1,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 6,
+          "per_object": {
+            "0": 6
+          },
+          "word": "6"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0006_pt1.mp4",
+    "answer": 1,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 11,
+          "per_object": {
+            "0": 11
+          },
+          "word": "11"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0007_pt1.mp4",
+    "answer": 4,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 8,
+          "per_object": {
+            "0": 8
+          },
+          "word": "8"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0008_pt1.mp4",
+    "answer": 2,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 8,
+          "per_object": {
+            "0": 8
+          },
+          "word": "8"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0009_pt1.mp4",
+    "answer": 3,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 10,
+          "per_object": {
+            "0": 10
+          },
+          "word": "10"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0010_pt1.mp4",
+    "answer": 3,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 1,
+          "per_object": {
+            "0": 1
+          },
+          "word": "1"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0011_pt1.mp4",
+    "answer": 3,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 1,
+          "per_object": {
+            "0": 1
+          },
+          "word": "1"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0012_pt1.mp4",
+    "answer": 2,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 12,
+          "per_object": {
+            "0": 12
+          },
+          "word": "12"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0013_pt1.mp4",
+    "answer": 4,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 1,
+          "per_object": {
+            "0": 1
+          },
+          "word": "1"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0014_pt1.mp4",
+    "answer": 4,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 1,
+          "per_object": {
+            "0": 1
+          },
+          "word": "1"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0015_pt1.mp4",
+    "answer": 3,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 5,
+          "per_object": {
+            "0": 5
+          },
+          "word": "5"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0016_pt1.mp4",
+    "answer": 3,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 2,
+          "per_object": {
+            "0": 2
+          },
+          "word": "2"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0017_pt1.mp4",
+    "answer": 1,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 2,
+          "per_object": {
+            "0": 2
+          },
+          "word": "2"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0018_pt1.mp4",
+    "answer": 2,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 2,
+          "per_object": {
+            "0": 2
+          },
+          "word": "2"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0019_pt1.mp4",
+    "answer": 2,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 6,
+          "per_object": {
+            "0": 6
+          },
+          "word": "6"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0020_pt1.mp4",
+    "answer": 0,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 1,
+          "per_object": {
+            "0": 1
+          },
+          "word": "1"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0021_pt1.mp4",
+    "answer": 4,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 2,
+          "per_object": {
+            "0": 2
+          },
+          "word": "2"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0022_pt1.mp4",
+    "answer": 2,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 7,
+          "per_object": {
+            "0": 7
+          },
+          "word": "7"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0023_pt1.mp4",
+    "answer": 5,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 2,
+          "per_object": {
+            "0": 2
+          },
+          "word": "2"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0024_pt1.mp4",
+    "answer": 4,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 3,
+          "per_object": {
+            "0": 3
+          },
+          "word": "3"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0025_pt1.mp4",
+    "answer": 2,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 13,
+          "per_object": {
+            "0": 13
+          },
+          "word": "13"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0026_pt1.mp4",
+    "answer": 5,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 2,
+          "per_object": {
+            "0": 2
+          },
+          "word": "2"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0027_pt1.mp4",
+    "answer": 3,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 1,
+          "per_object": {
+            "0": 1
+          },
+          "word": "1"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0028_pt1.mp4",
+    "answer": 4,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 3,
+          "per_object": {
+            "0": 3
+          },
+          "word": "3"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0029_pt1.mp4",
+    "answer": 2,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 11,
+          "per_object": {
+            "0": 11
+          },
+          "word": "11"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0030_pt1.mp4",
+    "answer": 1,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 8,
+          "per_object": {
+            "0": 8
+          },
+          "word": "8"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0031_pt1.mp4",
+    "answer": 4,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 10,
+          "per_object": {
+            "0": 10
+          },
+          "word": "10"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0032_pt1.mp4",
+    "answer": 2,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 2,
+          "per_object": {
+            "0": 2
+          },
+          "word": "2"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0033_pt1.mp4",
+    "answer": 1,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 5,
+          "per_object": {
+            "0": 5
+          },
+          "word": "5"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0034_pt1.mp4",
+    "answer": 2,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 1,
+          "per_object": {
+            "0": 1
+          },
+          "word": "1"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0035_pt1.mp4",
+    "answer": 4,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 1,
+          "per_object": {
+            "0": 1
+          },
+          "word": "1"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0036_pt1.mp4",
+    "answer": 0,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 1,
+          "per_object": {
+            "0": 1
+          },
+          "word": "1"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0037_pt1.mp4",
+    "answer": 5,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 8,
+          "per_object": {
+            "0": 8
+          },
+          "word": "8"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0038_pt1.mp4",
+    "answer": 4,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 1,
+          "per_object": {
+            "0": 1
+          },
+          "word": "1"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0039_pt1.mp4",
+    "answer": 1,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 5,
+          "per_object": {
+            "0": 5
+          },
+          "word": "5"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0040_pt1.mp4",
+    "answer": 3,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 4,
+          "per_object": {
+            "0": 4
+          },
+          "word": "4"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0041_pt1.mp4",
+    "answer": 2,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 0,
+          "per_object": {
+            "0": 0
+          },
+          "word": "0"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0042_pt1.mp4",
+    "answer": 4,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 0,
+          "per_object": {
+            "0": 0
+          },
+          "word": "0"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {}
+      }
+    }
+  },
+  {
+    "video": "0043_pt1.mp4",
+    "answer": 2,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 1,
+          "per_object": {
+            "0": 1
+          },
+          "word": "1"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0044_pt1.mp4",
+    "answer": 3,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 3,
+          "per_object": {
+            "0": 3
+          },
+          "word": "3"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0045_pt1.mp4",
+    "answer": 5,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 8,
+          "per_object": {
+            "0": 8
+          },
+          "word": "8"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0046_pt1.mp4",
+    "answer": 1,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 7,
+          "per_object": {
+            "0": 7
+          },
+          "word": "7"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0047_pt1.mp4",
+    "answer": 0,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 10,
+          "per_object": {
+            "0": 10
+          },
+          "word": "10"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0048_pt1.mp4",
+    "answer": 2,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 0,
+          "per_object": {
+            "0": 0
+          },
+          "word": "0"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {}
+      }
+    }
+  },
+  {
+    "video": "0049_pt1.mp4",
+    "answer": 2,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 240,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 11,
+          "per_object": {
+            "0": 11
+          },
+          "word": "11"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  },
+  {
+    "video": "0050_pt1.mp4",
+    "answer": 2,
+    "choices": [],
+    "chosen_operator": "count_transitions",
+    "pred": null,
+    "ok": false,
+    "n_frames": 243,
+    "n_tracks": 1,
+    "per_operator": {
+      "count_transitions": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "total": 7,
+          "per_object": {
+            "0": 7
+          },
+          "word": "7"
+        }
+      },
+      "location_atomic": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "rank": 0,
+          "word": "Left"
+        }
+      },
+      "location_grid": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "row": 2,
+          "col": 2,
+          "word": "Row 2, Column 2"
+        }
+      },
+      "order_by_duration": {
+        "pred": null,
+        "ok": false,
+        "raw": {
+          "obj": 0,
+          "word": "1",
+          "index_1based": 1
+        }
+      }
+    }
+  }
+]

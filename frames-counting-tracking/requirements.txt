@@ -1,0 +1,9 @@
+vllm==0.33.0
+transformers==5.20.2
+torch
+torchvision
+decord
+opencv-python-headless
+numpy
+tqdm
+huggingface_hub
